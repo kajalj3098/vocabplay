@@ -1,0 +1,149 @@
+{
+  "beginner": [
+    {
+      "id": "b1",
+      "theme": "emotions",
+      "title": "Basic Emotions",
+      "words": [
+        {
+          "word": "happy",
+          "meaning": "feeling or showing pleasure or contentment",
+          "example": "She felt happy when she saw her friends.",
+          "hint": "opposite of sad"
+        },
+        {
+          "word": "angry",
+          "meaning": "feeling or showing strong annoyance",
+          "example": "He was angry about the mistake.",
+          "hint": "starts with an 'a'"
+        },
+        {
+          "word": "tired",
+          "meaning": "in need of sleep or rest",
+          "example": "I feel very tired after a long day at work.",
+          "hint": "when you yawn"
+        },
+        {
+          "word": "excited",
+          "meaning": "very enthusiastic and eager",
+          "example": "The children were excited about the trip.",
+          "hint": "feeling before a fun event"
+        },
+        {
+          "word": "scared",
+          "meaning": "fearful or frightened",
+          "example": "She is scared of spiders.",
+          "hint": "how you feel watching a horror movie"
+        }
+      ],
+      "practice": [
+        {
+          "question": "When I lost my keys, I was very ____.",
+          "answer": "angry"
+        },
+        {
+          "question": "I can't wait for the concert, I am so ____!",
+          "answer": "excited"
+        }
+      ]
+    }
+  ],
+  "intermediate": [
+    {
+      "id": "i1",
+      "theme": "workplace",
+      "title": "Office Vocabulary",
+      "words": [
+        {
+          "word": "collaborate",
+          "meaning": "work jointly on an activity or project",
+          "example": "We need to collaborate to finish the project on time.",
+          "hint": "work together"
+        },
+        {
+          "word": "deadline",
+          "meaning": "the latest time or date by which something should be completed",
+          "example": "The deadline for the report is Friday.",
+          "hint": "time limit"
+        },
+        {
+          "word": "efficient",
+          "meaning": "achieving maximum productivity with minimum wasted effort",
+          "example": "She is a very efficient worker.",
+          "hint": "doing things well and fast"
+        },
+        {
+          "word": "propose",
+          "meaning": "put forward an idea or plan for consideration",
+          "example": "I propose we take a short break.",
+          "hint": "suggest"
+        },
+        {
+          "word": "feedback",
+          "meaning": "information about reactions to a product or a person's performance",
+          "example": "The manager gave me constructive feedback.",
+          "hint": "comments or review"
+        }
+      ],
+      "practice": [
+        {
+          "question": "We need to work together and ____ on this new feature.",
+          "answer": "collaborate"
+        },
+        {
+          "question": "Can you give me some ____ on my presentation?",
+          "answer": "feedback"
+        }
+      ]
+    }
+  ],
+  "advanced": [
+    {
+      "id": "a1",
+      "theme": "academic",
+      "title": "Academic Terminology",
+      "words": [
+        {
+          "word": "ubiquitous",
+          "meaning": "present, appearing, or found everywhere",
+          "example": "Smartphones have become ubiquitous in daily life.",
+          "hint": "everywhere"
+        },
+        {
+          "word": "ephemeral",
+          "meaning": "lasting for a very short time",
+          "example": "Fashions are ephemeral and change quickly.",
+          "hint": "short-lived"
+        },
+        {
+          "word": "paradigm",
+          "meaning": "a typical example or pattern of something; a model",
+          "example": "There is a new paradigm for public art in this country.",
+          "hint": "model or framework"
+        },
+        {
+          "word": "ambiguous",
+          "meaning": "open to more than one interpretation; having a double meaning",
+          "example": "The law was ambiguous, leading to confusion.",
+          "hint": "unclear or vague"
+        },
+        {
+          "word": "pragmatic",
+          "meaning": "dealing with things sensibly and realistically in a way that is based on practical rather than theoretical considerations",
+          "example": "She took a pragmatic approach to solving the problem.",
+          "hint": "practical"
+        }
+      ],
+      "practice": [
+        {
+          "question": "The internet is a ____ presence in modern society.",
+          "answer": "ubiquitous"
+        },
+        {
+          "question": "His instructions were ____, so we didn't know what to do.",
+          "answer": "ambiguous"
+        }
+      ]
+    }
+  ]
+}

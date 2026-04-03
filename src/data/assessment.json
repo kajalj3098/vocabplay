@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "question": "Which word describes someone who is stubbornly refusing to compromise?",
+    "options": ["Malleable", "Intransigent", "Benevolent", "Amiable"],
+    "answer": "Intransigent",
+    "type": "mcq"
+  },
+  {
+    "id": 2,
+    "question": "What is a synonym for 'ephemeral'?",
+    "options": ["Permanent", "Fleeting", "Monolithic", "Endless"],
+    "answer": "Fleeting",
+    "type": "mcq"
+  },
+  {
+    "id": 3,
+    "question": "If someone's speech is designed to confuse the public and hide real issues, it is full of...",
+    "options": ["Clarity", "Obfuscation", "Candor", "Brevity"],
+    "answer": "Obfuscation",
+    "type": "mcq"
+  },
+  {
+    "id": 4,
+    "question": "Which word means 'a harsh, discordant mixture of sounds'?",
+    "options": ["Symphony", "Cacophony", "Melody", "Harmony"],
+    "answer": "Cacophony",
+    "type": "mcq"
+  },
+  {
+    "id": 5,
+    "question": "Tending to be quiet and not speaking frequently is defined as:",
+    "options": ["Garrulous", "Loquacious", "Reticent", "Verbose"],
+    "answer": "Reticent",
+    "type": "mcq"
+  },
+  {
+    "id": 6,
+    "question": "Fill in the blank contextually: The evidence was incredibly _____, proving undeniably that he was innocent.",
+    "answer": "compelling",
+    "type": "fill-in"
+  },
+  {
+    "id": 7,
+    "question": "Fill in the blank contextually: Her _____ efforts over the decade resulted in curing the rare disease against all odds.",
+    "answer": "tireless",
+    "type": "fill-in"
+  },
+  {
+    "id": 8,
+    "question": "Fill in the blank contextually: The new manager had quite a _____ approach, destroying old systems ruthlessly to establish his own order.",
+    "answer": "draconian",
+    "type": "fill-in"
+  },
+  {
+    "id": 9,
+    "question": "Fill in the blank contextually: Despite the tragedy, the survivor remained deeply _____, keeping the morale of others high.",
+    "answer": "optimistic",
+    "type": "fill-in"
+  },
+  {
+    "id": 10,
+    "question": "Fill in the blank contextually: By ignoring the rules constantly, she showed a _____ disregard for authority.",
+    "answer": "blatant",
+    "type": "fill-in"
+  }
+]
